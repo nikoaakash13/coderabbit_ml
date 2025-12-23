@@ -1,0 +1,13 @@
+# .coderabbit.yaml
+language: "en-US"
+early_access: true # Use latest reasoning models
+reviews:
+  profile: "assertive" # Important: "chill" might miss the subtle logic bugs
+  high_level_summary: true
+  auto_review:
+    enabled: true
+  path_instructions:
+    - path: "**/*.py"
+      instructions: |
+        You are a Senior Principal Data Scientist. 
+        Focus strictly on standard machine learning principles.
